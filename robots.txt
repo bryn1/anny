@@ -1,2 +1,145 @@
-User-agent: *
-Allow: /
+# robots.txt — sibbamala.com host root (RFC 9309: this file governs every
+# site served on this host, including all https://sibbamala.com/<name>/ apps).
+#
+# © 2026 the site owner — all rights reserved.
+#
+# TEXT-AND-DATA-MINING RESERVATION — EXPRESSLY RESERVED
+# Text and data mining of the content on this host under Article 4(3) of
+# Directive (EU) 2019/790 is EXPRESSLY RESERVED. No use of any published
+# content (text, images, data) for AI model training, RAG ingestion,
+# scraping or republication is licensed without the site owner's prior
+# written consent.
+#   Human-readable statement: https://sibbamala.com/no-ai.html
+#   TDM Rep: https://sibbamala.com/.well-known/tdmrep.json
+#
+# Content-Signal: search=yes, ai-input=no, ai-train=no
+# (Cloudflare content-signals format. Search stays open — this site wants
+# to remain findable — while use as AI input and AI training are refused.)
+
+# ---------------------------------------------------------------------------
+# USER-AGENT RULES
+# The named groups below are the blocklist: AI / LLM crawler and scraper
+# user agents. The list is prefix-matched per RFC 9309, so a short family
+# name covers the family's versioned tokens. Legitimate search-engine bots
+# (Googlebot, bingbot, DuckDuckBot) are explicitly allowed. Every other
+# agent falls under the wildcard group at the bottom: the site is allowed,
+# /tarpit/ is not for anyone.
+# ---------------------------------------------------------------------------
+
+user-agent: GPTBot
+disallow: /
+
+user-agent: ChatGPT-User
+disallow: /
+
+user-agent: OAI-SearchBot
+disallow: /
+
+user-agent: ClaudeBot
+disallow: /
+
+user-agent: Claude-Web
+disallow: /
+
+user-agent: Claude-SearchBot
+disallow: /
+
+user-agent: anthropic-ai
+disallow: /
+
+user-agent: CCBot
+disallow: /
+
+user-agent: Google-Extended
+disallow: /
+
+user-agent: GoogleOther
+disallow: /
+
+user-agent: Applebot-Extended
+disallow: /
+
+user-agent: Applebot
+disallow: /
+
+user-agent: PerplexityBot
+disallow: /
+
+user-agent: Perplexity-User
+disallow: /
+
+user-agent: Meta-External
+disallow: /
+
+user-agent: FacebookBot
+disallow: /
+
+user-agent: cohere-ai
+disallow: /
+
+user-agent: DuckAssistBot
+disallow: /
+
+user-agent: YouBot
+disallow: /
+
+user-agent: WebScout
+disallow: /
+
+user-agent: FriendlySpider
+disallow: /
+
+user-agent: SeekportBot
+disallow: /
+
+user-agent: KangarooBot
+disallow: /
+
+user-agent: Omgilibot
+disallow: /
+
+user-agent: Omgili
+disallow: /
+
+user-agent: Timpibot
+disallow: /
+
+user-agent: Bytespider
+disallow: /
+
+user-agent: Amazonbot
+disallow: /
+
+user-agent: Diffbot
+disallow: /
+
+user-agent: PetalBot
+disallow: /
+
+user-agent: TurnitinBot
+disallow: /
+
+user-agent: Sogou
+disallow: /
+
+user-agent: ImagesiftBot
+disallow: /
+
+user-agent: Zoominfobot
+disallow: /
+
+# Legitimate search engines — explicitly welcome.
+user-agent: Googlebot
+allow: /
+
+user-agent: bingbot
+allow: /
+
+user-agent: DuckDuckBot
+allow: /
+
+# Everyone else: the site is open for search and honest browsing.
+# /tarpit/ is a filler area that no honest agent should ever crawl.
+user-agent: *
+disallow: /tarpit/
+allow: /

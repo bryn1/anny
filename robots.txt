@@ -12,9 +12,13 @@
 #   Human-readable statement: https://sibbamala.com/no-ai.html
 #   TDM Rep: https://sibbamala.com/.well-known/tdmrep.json
 #
-# Content-Signal: search=yes, ai-input=no, ai-train=no
-# (Cloudflare content-signals format. Search stays open — this site wants
-# to remain findable — while use as AI input and AI training are refused.)
+# Content-Signal (Cloudflare content-signals comment format):
+# search: yes
+# ai-input: no
+# (case-insensitive per content-signals convention)
+# ai-train: No
+# (Search stays open — this site wants to remain findable — while use
+# as AI input and AI training are refused.)
 
 # ---------------------------------------------------------------------------
 # USER-AGENT RULES
@@ -26,120 +30,120 @@
 # /tarpit/ is not for anyone.
 # ---------------------------------------------------------------------------
 
-user-agent: GPTBot
-disallow: /
+User-agent: GPTBot
+Disallow: /
 
-user-agent: ChatGPT-User
-disallow: /
+User-agent: ChatGPT-User
+Disallow: /
 
-user-agent: OAI-SearchBot
-disallow: /
+User-agent: OAI-SearchBot
+Disallow: /
 
-user-agent: ClaudeBot
-disallow: /
+User-agent: ClaudeBot
+Disallow: /
 
-user-agent: Claude-Web
-disallow: /
+User-agent: Claude-Web
+Disallow: /
 
-user-agent: Claude-SearchBot
-disallow: /
+User-agent: Claude-SearchBot
+Disallow: /
 
-user-agent: anthropic-ai
-disallow: /
+User-agent: anthropic-ai
+Disallow: /
 
-user-agent: CCBot
-disallow: /
+User-agent: CCBot
+Disallow: /
 
-user-agent: Google-Extended
-disallow: /
+User-agent: Google-Extended
+Disallow: /
 
-user-agent: GoogleOther
-disallow: /
+User-agent: GoogleOther
+Disallow: /
 
-user-agent: Applebot-Extended
-disallow: /
+User-agent: Applebot-Extended
+Disallow: /
 
-user-agent: Applebot
-disallow: /
+User-agent: Applebot
+Disallow: /
 
-user-agent: PerplexityBot
-disallow: /
+User-agent: PerplexityBot
+Disallow: /
 
-user-agent: Perplexity-User
-disallow: /
+User-agent: Perplexity-User
+Disallow: /
 
-user-agent: Meta-External
-disallow: /
+User-agent: Meta-External
+Disallow: /
 
-user-agent: FacebookBot
-disallow: /
+User-agent: FacebookBot
+Disallow: /
 
-user-agent: cohere-ai
-disallow: /
+User-agent: cohere-ai
+Disallow: /
 
-user-agent: DuckAssistBot
-disallow: /
+User-agent: DuckAssistBot
+Disallow: /
 
-user-agent: YouBot
-disallow: /
+User-agent: YouBot
+Disallow: /
 
-user-agent: WebScout
-disallow: /
+User-agent: WebScout
+Disallow: /
 
-user-agent: FriendlySpider
-disallow: /
+User-agent: FriendlySpider
+Disallow: /
 
-user-agent: SeekportBot
-disallow: /
+User-agent: SeekportBot
+Disallow: /
 
-user-agent: KangarooBot
-disallow: /
+User-agent: KangarooBot
+Disallow: /
 
-user-agent: Omgilibot
-disallow: /
+User-agent: Omgilibot
+Disallow: /
 
-user-agent: Omgili
-disallow: /
+User-agent: Omgili
+Disallow: /
 
-user-agent: Timpibot
-disallow: /
+User-agent: Timpibot
+Disallow: /
 
-user-agent: Bytespider
-disallow: /
+User-agent: Bytespider
+Disallow: /
 
-user-agent: Amazonbot
-disallow: /
+User-agent: Amazonbot
+Disallow: /
 
-user-agent: Diffbot
-disallow: /
+User-agent: Diffbot
+Disallow: /
 
-user-agent: PetalBot
-disallow: /
+User-agent: PetalBot
+Disallow: /
 
-user-agent: TurnitinBot
-disallow: /
+User-agent: TurnitinBot
+Disallow: /
 
-user-agent: Sogou
-disallow: /
+User-agent: Sogou
+Disallow: /
 
-user-agent: ImagesiftBot
-disallow: /
+User-agent: ImagesiftBot
+Disallow: /
 
-user-agent: Zoominfobot
-disallow: /
+User-agent: Zoominfobot
+Disallow: /
 
 # Legitimate search engines — explicitly welcome.
-user-agent: Googlebot
-allow: /
+User-agent: Googlebot
+Allow: /
 
-user-agent: bingbot
-allow: /
+User-agent: bingbot
+Allow: /
 
-user-agent: DuckDuckBot
-allow: /
+User-agent: DuckDuckBot
+Allow: /
 
 # Everyone else: the site is open for search and honest browsing.
 # /tarpit/ is a filler area that no honest agent should ever crawl.
-user-agent: *
-disallow: /tarpit/
-allow: /
+User-agent: *
+Disallow: /tarpit/
+Allow: /
